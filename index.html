@@ -1,0 +1,51 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Bulk Action Tools for Confluence — Documentation</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header><nav>
+    <a class="brand" href="index.html">Bulk Action Tools for Confluence</a>
+    <div class="links">
+      <a href="index.html">Docs</a>
+      <a href="privacy.html">Privacy Policy</a>
+      <a href="eula.html">EULA</a>
+      <a href="support.html">Support</a>
+    </div>
+  </nav></header>
+  <main>
+    <span class="badge">Runs on Atlassian Forge • Zero External Servers</span>
+    <h1>Bulk Action Tools for Confluence</h1>
+    <p>Safely manage labels, reorganize page trees, archive stale documentation, and clean up Confluence spaces in bulk — running 100% inside Atlassian Cloud infrastructure.</p>
+
+    <div class="card">
+      <strong>Migrating from legacy Connect apps ahead of Jan 31, 2027?</strong><br />
+      This app is built natively on Atlassian Forge with zero external data egress, dry-run previews, and CSV audit logs for compliance teams.
+    </div>
+
+    <h2>Core Features</h2>
+    <ul>
+      <li><strong>Bulk Label Management:</strong> Add, remove, rename, merge, or split labels across hundreds of pages in one batch.</li>
+      <li><strong>Subtree Selection:</strong> Filter by space, title, or existing label (including untagged pages), then click <code>+ Include Descendants</code> to select entire nested hierarchies.</li>
+      <li><strong>Bulk Move Pages:</strong> Re-parent multiple pages under a new parent page with self-move protection.</li>
+      <li><strong>Bulk Archive &amp; Delete:</strong> Batch archive pages or move pages to space trash (protected by typed <code>DELETE</code> confirmation).</li>
+      <li><strong>Dry-Run Preview &amp; CSV Audit Log:</strong> Inspect exact page counts before execution and copy a timestamped CSV audit trail after every run.</li>
+    </ul>
+
+    <h2>Quick Start</h2>
+    <ol>
+      <li>Open Confluence → <strong>Apps</strong> → <strong>Bulk Action Tools</strong>.</li>
+      <li>Select a Confluence Space to load pages and live labels.</li>
+      <li>Filter by title or label, check target pages (or use <strong>+ Include Descendants</strong>).</li>
+      <li>Choose an operation, click <strong>Dry-Run Preview</strong>, verify the summary, and execute.</li>
+    </ol>
+
+    <h2>Permissions &amp; Security</h2>
+    <p>All operations run strictly under the signed-in Confluence user's permissions. If a user does not have edit, archive, or delete permission on a page or space, Confluence enforces that restriction automatically.</p>
+  </main>
+  <footer>© 2026 Cadance. Built natively on Atlassian Forge.</footer>
+</body>
+</html>
