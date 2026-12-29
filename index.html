@@ -22,19 +22,21 @@
     <p>Safely manage labels, reorganize page trees, archive stale documentation, and clean up Confluence spaces in bulk — running 100% inside Atlassian Cloud infrastructure.</p>
 
     <div class="card">
-      <strong>Migrating from legacy Connect apps ahead of Jan 31, 2027?</strong><br />
+      <strong>How does BulkOps process your data?</strong><br />
       This app is built natively on Atlassian Forge with zero external data egress, dry-run previews, and CSV audit logs for compliance teams.
     </div>
 
     <h2>Core Features</h2>
+    <p>The preview release adds page-by-page changes, nested move protection and label rechecks. If your version shows only totals, review the selected pages manually and move only the top parent of each branch.</p>
     <ul>
       <li><strong>Bulk Label Management:</strong> Add, remove, rename, merge, or split labels across hundreds of pages in one batch.</li>
-      <li><strong>Subtree Selection:</strong> Filter by space, title, or existing label (including untagged pages), then click <code>+ Include Descendants</code> to select entire nested hierarchies.</li>
-      <li><strong>Bulk Move Pages:</strong> Re-parent multiple pages under a new parent page with self-move protection.</li>
-      <li><strong>Bulk Archive &amp; Delete:</strong> Batch archive pages or move pages to space trash (protected by typed <code>DELETE</code> confirmation).</li>
-      <li><strong>Dry-Run Preview &amp; CSV Audit Log:</strong> Inspect exact page counts before execution and copy a timestamped CSV audit trail after every run.</li>
+      <li><strong>Subtree Selection:</strong> Filter by space, title, or existing label (including untagged pages), then click <code>+ Include Descendants</code> to include descendants among the loaded pages. The view loads up to 500 pages per space.</li>
+      <li><strong>Bulk Move Pages:</strong> Move selected branches together. Selected child pages stay with their parents. Moving a parent also moves descendants outside the current filter. Loaded descendants cannot be destinations.</li>
+      <li><strong>Bulk Archive &amp; Delete:</strong> Submit archive requests and check their completion in Confluence, or move pages to space trash (protected by typed <code>DELETE</code> confirmation).</li>
+      <li><strong>Dry-Run Preview &amp; CSV Audit Log:</strong> Check page names, IDs, hidden selections and label changes before execution and copy a timestamped CSV audit trail after every run.</li>
     </ul>
 
+    <p>Label changes skip unreadable and unchanged pages. If an update fails, review the refreshed labels before retrying. A multi-label operation can succeed in part.</p>
     <h2>Quick Start</h2>
     <ol>
       <li>Open Confluence → <strong>Apps</strong> → <strong>Bulk Action Tools</strong>.</li>
